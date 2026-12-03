@@ -1,6 +1,6 @@
 # SigmaOS-cinnamon
 
-Cinnamon desktop component for SigmaOS inspired by Linux Mint
+Cinnamon desktop component for SigmaOS SigmaOS-native component
 
 - **Category:** Desktop/UI
 - **Engine:** desktop_env
