@@ -88,6 +88,36 @@ impl AssetRegistry {
     }
 }
 
+impl AssetRegistry {
+    /// Iterate over (name, path) pairs in sorted order.
+    pub fn items(&self) -> impl Iterator<Item = (&str, &str)> {
+        self.assets.iter().map(|(k, v)| (k.as_str(), v.as_str()))
+    }
+
+    /// Persist the registry as TSV (`name<TAB>path` per line).
+    pub fn save_to(&self, path: &std::path::Path) -> std::io::Result<()> {
+        use std::io::Write;
+        let mut f = std::fs::File::create(path)?;
+        for (name, p) in self.items() {
+            writeln!(f, "{name}	{p}")?;
+        }
+        Ok(())
+    }
+
+    /// Load a registry previously written by [`Self::save_to`].
+    /// Malformed lines are skipped; duplicates keep the first entry.
+    pub fn load_from(path: &std::path::Path) -> std::io::Result<Self> {
+        let mut reg = Self::new();
+        let text = std::fs::read_to_string(path)?;
+        for line in text.lines() {
+            if let Some((name, p)) = line.split_once('\t') {
+                let _ = reg.register(name, p);
+            }
+        }
+        Ok(reg)
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
