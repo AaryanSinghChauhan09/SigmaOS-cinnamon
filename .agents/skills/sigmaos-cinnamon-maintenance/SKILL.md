@@ -1,6 +1,6 @@
 ---
 name: sigmaos-cinnamon-maintenance
-description: Maintain SigmaOS-cinnamon (system): Cinnamon desktop component for SigmaOS SigmaOS-native component
+description: "Maintain SigmaOS-cinnamon (system): Cinnamon desktop component for SigmaOS SigmaOS-native component"
 ---
 
 # SigmaOS-cinnamon Maintenance & Parity Skill
