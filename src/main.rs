@@ -3,6 +3,8 @@
 //! Commands: add <name> <path> | list | get <name> | count | stats
 //! Store: --store PATH | $SIGMAOS_CINNAMON_STORE | $XDG_STATE_HOME/sigmaos/cinnamon.tsv
 
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 use sigmaos_cinnamon::AssetRegistry;
 use std::io::Write;
 use std::path::PathBuf;
