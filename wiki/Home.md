@@ -1,6 +1,6 @@
 # SigmaOS-cinnamon
 
-Cinnamon desktop component for SigmaOS SigmaOS-native component
+cinnamon — asset registry CLI.
 
 ## Overview
 
