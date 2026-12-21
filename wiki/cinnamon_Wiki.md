@@ -1,10 +1,10 @@
 # SigmaOS-cinnamon Component Wiki
 
-Cinnamon desktop component for SigmaOS SigmaOS-native component
+cinnamon — asset registry CLI
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-cinnamon`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
