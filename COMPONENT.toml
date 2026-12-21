@@ -7,7 +7,7 @@ description = "cinnamon — asset registry CLI"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-cinnamon"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
