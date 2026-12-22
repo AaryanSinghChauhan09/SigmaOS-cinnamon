@@ -18,7 +18,7 @@
 
 ## 2. Connection Status (SigmaOS Fleet Interconnectivity)
 
-- **Provides:** `sigmaos-cinnamon`
+- **Provides:** sigmaos-cinnamon
 - **Consolidation / Suite Status:** Consolidated into suite `desktop` (`SigmaOS-desktop-environment`)
 - **Fleet Control Plane (`SigmaOS`):** `tools-sigmaos.sh` Present · `AGENTS.md` Present · `COMPONENTS.toml` Registered
 - **GitHub Wiki Staging (`wiki/`):** Present & Clean
