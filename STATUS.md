@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Cinnamon desktop component for SigmaOS SigmaOS-native component
+- **Description:** cinnamon — asset registry CLI
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-cinnamon` · Version `0.1.0` · Kind `desktop_env` · Category `Desktop/UI`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
