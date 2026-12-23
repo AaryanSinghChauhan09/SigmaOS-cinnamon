@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-cinnamon
-- **Description:** cinnamon — asset registry CLI
+- **Description:** Asset registry CLI
 - **Implementation:** Rust — 3 source file(s), ~347 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** `tests/` present · **CI workflows:** 4
-- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: strip name-prefix from component description (2026-12-23)
+- **Working tree:** clean
 
 ## Connection status
 
