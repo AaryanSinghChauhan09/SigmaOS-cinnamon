@@ -1,10 +1,10 @@
 # SigmaOS-cinnamon
 
-cinnamon — asset registry CLI.
+Asset registry CLI.
 
 ## Overview
 
-`SigmaOS-cinnamon` — cinnamon — asset registry CLI. It follows the fleet-wide
+`SigmaOS-cinnamon` — Asset registry CLI. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

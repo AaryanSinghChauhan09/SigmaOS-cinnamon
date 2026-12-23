@@ -3,7 +3,7 @@ name = "SigmaOS-cinnamon"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "cinnamon — asset registry CLI"
+description = "Asset registry CLI"
 license = "GPL-3.0-or-later"
 upstream = []
 

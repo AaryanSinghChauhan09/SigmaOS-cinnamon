@@ -1,6 +1,6 @@
 # SigmaOS-cinnamon Component Wiki
 
-cinnamon — asset registry CLI
+Asset registry CLI
 
 ## Component contract
 

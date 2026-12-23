@@ -1,6 +1,6 @@
 # SigmaOS-cinnamon
 
-- **Description:** cinnamon — asset registry CLI
+- **Description:** Asset registry CLI
 - **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~331 non-empty LOC
 - **Tests:** `tests/` present

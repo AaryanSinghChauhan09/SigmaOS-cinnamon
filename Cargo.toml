@@ -3,7 +3,7 @@ name = "sigmaos_cinnamon"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "cinnamon — asset registry CLI"
+description = "Asset registry CLI"
 
 [lib]
 name = "sigmaos_cinnamon"
