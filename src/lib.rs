@@ -118,6 +118,17 @@ impl AssetRegistry {
     }
 }
 
+/// Backwards-compatible component handle (kept for existing callers/tests).
+#[derive(Debug, Default)]
+pub struct Component;
+
+impl Component {
+    /// Create the component handle.
+    pub fn new() -> Self {
+        Self
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -154,16 +165,5 @@ mod tests {
             AssetRegistry::new().resolve("x"),
             Err(AssetError::NotFound(_))
         ));
-    }
-}
-
-/// Backwards-compatible component handle (kept for existing callers/tests).
-#[derive(Debug, Default)]
-pub struct Component;
-
-impl Component {
-    /// Create the component handle.
-    pub fn new() -> Self {
-        Self
     }
 }
